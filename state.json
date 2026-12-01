@@ -2,8 +2,8 @@
   "errors": 0,
   "forms": {
     "https://dotazniky.agel.cz/dotaznik/npo/cpm": {
-      "kind": "SCHEDULED",
-      "msg": "Dotazník bude dostupný od 01.12.2026 8:00.",
+      "kind": "OPEN",
+      "msg": "Vstupní dotazník Centra preventivní medicíny",
       "url": "https://dotazniky.agel.cz/dotaznik/npo/cpm"
     },
     "https://dotazniky.agel.cz/dotaznik/npo/cpm-trinec": {
@@ -12,5 +12,7 @@
       "url": "https://dotazniky.agel.cz/dotaznik/NPO/cpm-trinec"
     }
   },
+  "open_last_notify": "2026-12-01T08:01+01:00",
+  "open_since": "2026-12-01T08:01+01:00",
   "panel_text": "Vážení klienti, s radostí oznamujeme, že přihlašování do Programu preventivní medicíny na pracovišti Třinec bude spuštěno v úterý 1. 12. 2026 v 8:00. Přihlásit se můžete vyplněním přihlašovacího dotazníku, který se v tento čas zpřístupní přímo zde na našich webových stránkách. Kapacita je omezená. Po jejím naplnění už další přihlášky nebude možné přijmout, proto doporučujeme vyplnit dotazník co nejdříve po zahájení. Pokud se Vám tentokrát přihlásit nepodaří, nemusíte se obávat. Další kolo přihlašování plánujeme opět v příštím roce a jeho termín včas zveřejníme na našich webových stránkách. Zaregistrujte se Děkujeme za Váš zájem o Program preventivní medicíny a těšíme se na Vás."
 }
