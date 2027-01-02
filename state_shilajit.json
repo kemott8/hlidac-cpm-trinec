@@ -1,5 +1,4 @@
 {
-  "alert_price": 4159,
   "errors": 0,
   "history": [
     {
@@ -17,9 +16,13 @@
     {
       "d": "2026-12-20",
       "p": 4159
+    },
+    {
+      "d": "2027-01-02",
+      "p": 5199
     }
   ],
-  "in_sale": true,
-  "last_check": "2027-01-01",
-  "last_price": 4159
+  "in_sale": false,
+  "last_check": "2027-01-02",
+  "last_price": 5199
 }
